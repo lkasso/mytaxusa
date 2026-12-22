@@ -6,7 +6,7 @@ dependencies = [
     "claude-agent-sdk>=0.2.181",
     "flask>=3.1,<4",
     "pdfplumber>=0.11.10",
-    "pypdf>=7.1.0",
+    "pypdf>=7.2.0",
     "reportlab>=5.1.0",
 ]
 
